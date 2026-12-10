@@ -1,0 +1,10 @@
+feat(v1-release-audit): per-profile token, broker-less live boot, validation deploy
+
+- profile-auth middleware: secret token per profile, owner-only endpoints closed in production
+- live mode without Kite credentials boots (Yahoo daily data only), broker engines off
+- render.yaml = validation blueprint (one disk via PERSIST_DIR); demo moved to deploy/render.demo.yaml
+- snapshot ignores forming daily candle; Today freshness banner; VWAP dropped from daily changes
+- usage events + usefulness prompt; /health reports mode and snapshot; scripts/yahoo-probe.js
+- docs and handover updated
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
